@@ -1,0 +1,6 @@
+{
+  "name": "Homely",
+  "description": "Unified app for managing home location details, family member connections, shared household digital inventories, and restock shopping lists with AI household insights.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
